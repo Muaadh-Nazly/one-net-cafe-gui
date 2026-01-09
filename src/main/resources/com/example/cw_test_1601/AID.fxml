@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="649.0" prefWidth="505.0" styleClass="panes" stylesheets="@Application.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cw_test_1601.AID">
+   <Label layoutX="60.0" layoutY="29.0" text="Code">
+      <font>
+         <Font size="18.0" />
+      </font>
+   </Label>
+   <Label layoutX="60.0" layoutY="65.0" text="Name">
+      <font>
+         <Font size="18.0" />
+      </font>
+   </Label>
+   <Label layoutX="60.0" layoutY="106.0" text="Brand">
+      <font>
+         <Font size="18.0" />
+      </font>
+   </Label>
+   <Label layoutX="60.0" layoutY="145.0" text="Price">
+      <font>
+         <Font size="18.0" />
+      </font>
+   </Label>
+   <Label layoutX="60.0" layoutY="182.0" text="Quantity">
+      <font>
+         <Font size="18.0" />
+      </font>
+   </Label>
+   <Label layoutX="60.0" layoutY="221.0" text="Category">
+      <font>
+         <Font size="18.0" />
+      </font>
+   </Label>
+   <Label layoutX="60.0" layoutY="265.0" text="Date">
+      <font>
+         <Font size="18.0" />
+      </font>
+   </Label>
+   <Label layoutX="60.0" layoutY="309.0" text="Image">
+      <font>
+         <Font size="18.0" />
+      </font>
+   </Label>
+   <TextField fx:id="itemCode" layoutX="210.0" layoutY="25.0" onKeyReleased="#onCodeRelease" prefHeight="26.0" prefWidth="230.0" promptText="001" styleClass="paneInputs" />
+   <TextField fx:id="itemName" layoutX="210.0" layoutY="65.0" onKeyReleased="#onNameReleased" prefHeight="26.0" prefWidth="230.0" promptText="Speaker" styleClass="paneInputs" />
+   <TextField fx:id="itemBrand" layoutX="210.0" layoutY="105.0" onKeyReleased="#onBrandReleased" prefHeight="26.0" prefWidth="230.0" promptText="Samsung" styleClass="paneInputs" />
+   <TextField fx:id="itemCategory" layoutX="210.0" layoutY="223.0" onKeyReleased="#onCategoryReleased" prefHeight="26.0" prefWidth="230.0" promptText="Speaker" styleClass="paneInputs" />
+   <TextField fx:id="itemPrice" layoutX="209.0" layoutY="144.0" onKeyReleased="#onPriceReleased" prefHeight="26.0" prefWidth="230.0" promptText="21966.00" styleClass="paneInputs" />
+   <TextField fx:id="itemQuantity" layoutX="210.0" layoutY="184.0" onKeyReleased="#onQuantityReleased" prefHeight="26.0" prefWidth="230.0" promptText="10" styleClass="paneInputs" />
+   <DatePicker fx:id="addedDate" editable="false" layoutX="209.0" layoutY="263.0" onHiding="#onDateReleased"  prefHeight="26.0" prefWidth="230.0" promptText="2022-04-23" styleClass="paneInputs" />
+   <Button fx:id="fileChooser" layoutX="210.0" layoutY="308.0" mnemonicParsing="false" onAction="#onChooseBtnClick" styleClass="chooseBtn" text="Choose File" />
+   <Pane id="imagePane" layoutX="297.0" layoutY="308.0" prefHeight="165.0" prefWidth="147.0">
+      <children>
+         <ImageView id="itemImage" fx:id="itemImage" fitHeight="155.0" fitWidth="138.0" layoutX="4.0" layoutY="5.0" pickOnBounds="true" preserveRatio="true" />
+      </children>
+   </Pane>
+
+   <Text fx:id="errorCallStr" fill="#940000" layoutX="80.0" layoutY="498.0" strokeType="OUTSIDE" strokeWidth="0.0" textAlignment="CENTER" wrappingWidth="339.0">
+      <font>
+         <Font size="20.0" />
+      </font>
+   </Text>
+   <Text fx:id="errorCallNum" fill="#940000" layoutX="29.0" layoutY="531.0" strokeType="OUTSIDE" strokeWidth="0.0" textAlignment="CENTER" wrappingWidth="433.0">
+      <font>
+         <Font size="20.0" />
+      </font>
+   </Text>
+   <Text fx:id="errorCallDate" fill="#940000" layoutX="80.0" layoutY="569.0" strokeType="OUTSIDE" strokeWidth="0.0" textAlignment="CENTER" wrappingWidth="339.0">
+      <font>
+         <Font size="20.0" />
+      </font>
+   </Text>
+   <Button id="saveBtn" fx:id="saveBtn" layoutX="201.0" layoutY="587.0" mnemonicParsing="false" onAction="#onSaveBtnClick" prefHeight="48.0" prefWidth="100.0" text="Save" />
+   <Text fx:id="codeText" fill="RED" layoutX="209.0" layoutY="19.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="230.0" />
+   <Text fx:id="quantityText" fill="RED" layoutX="210.0" layoutY="182.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="230.0" />
+   <Text fx:id="dateText" fill="RED" layoutX="210.0" layoutY="260.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="230.0" />
+   <Text fx:id="priceText" fill="RED" layoutX="209.0" layoutY="142.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="230.0" />
+   <Text fx:id="nameText" fill="RED" layoutX="209.0" layoutY="62.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="230.0" />
+   <Text fx:id="brandText" fill="RED" layoutX="209.0" layoutY="104.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="230.0" />
+   <Text fx:id="categoryText" fill="RED" layoutX="209.0" layoutY="222.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="230.0" />
+
+
+</AnchorPane>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="480.0" prefWidth="496.0" styleClass="secondaryPane" stylesheets="@Application.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cw_test_1601.DID">
+   <Label layoutX="35.0" layoutY="62.0" prefHeight="28.0" prefWidth="422.0" text="Enter the item code that need to be deleted" textFill="#6bffeb">
+      <font>
+         <Font size="22.0" />
+      </font>
+   </Label>
+   <TextField fx:id="deleteItem" layoutX="142.0" layoutY="104.0" prefHeight="39.0" prefWidth="209.0" styleClass="paneInputs">
+      <font>
+         <Font size="20.0" />
+      </font></TextField>
+   <Button id="deleteBtn" fx:id="deleteBtn" layoutX="201.0" layoutY="169.0" mnemonicParsing="false" onAction="#deleteBtnClick" prefHeight="40.0" prefWidth="91.0" text="Delete Item" />
+   <Label fx:id="errorNotFound" alignment="CENTER" layoutX="28.0" layoutY="222.0" prefHeight="26.0" prefWidth="422.0" textFill="RED">
+      <font>
+         <Font size="20.0" />
+      </font></Label>
+   <TableView fx:id="tableCodes" layoutY="297.0" prefHeight="200.0" prefWidth="496.0">
+     <columns>
+       <TableColumn fx:id="codes" prefWidth="253.0" styleClass="tableColumn">
+            <graphic>
+               <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Codes" />
+            </graphic></TableColumn>
+       <TableColumn fx:id="names" prefWidth="228.0" styleClass="tableColumn">
+            <graphic>
+               <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Names" />
+            </graphic></TableColumn>
+     </columns>
+   </TableView>
+</AnchorPane>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="216.0" prefWidth="321.0" stylesheets="@Application.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cw_test_1601.LDI2">
+   <children>
+      <TableView fx:id="dealerItemsTable" prefHeight="213.0" prefWidth="321.0" styleClass="ldiTable">
+        <columns>
+          <TableColumn fx:id="itemName" prefWidth="75.0" sortable="false" styleClass="ldiTable">
+               <graphic>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Item Name" />
+               </graphic></TableColumn>
+          <TableColumn fx:id="itemBrand" prefWidth="83.0" sortable="false" styleClass="ldiTable">
+               <graphic>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Item Brand" />
+               </graphic></TableColumn>
+            <TableColumn fx:id="itemPrice" prefWidth="75.0" sortable="false" styleClass="ldiTable">
+               <graphic>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Item Price" />
+               </graphic></TableColumn>
+            <TableColumn fx:id="itemQuantity" prefWidth="87.0" sortable="false" styleClass="ldiTable">
+               <graphic>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Item Quantity" />
+               </graphic></TableColumn>
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

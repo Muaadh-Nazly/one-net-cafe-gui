@@ -1,0 +1,195 @@
+#loginPane{
+    -fx-background-color: linear-gradient(to right bottom, #5be09b, #13a6de);
+}
+.loginInputs{
+    -fx-border-color: #c29e00;
+    -fx-border-style: solid;
+    -fx-border-radius: 5px;
+    -fx-border-width: 4px;
+    -fx-background-color: #e5d9a7;
+
+}
+.loginInputs:hover{
+    -fx-background-color: #fae072;
+    -fx-scale-x: 1.05;
+}
+.loginInputs:focused{
+    -fx-background-color: #f6d745;
+    -fx-scale-x: 1.03;
+}
+
+#loginBtn{
+    -fx-background-color: #040088;
+    -fx-text-fill: linear-gradient(to right bottom, #5be09b, #13a6de);
+}
+
+#loginBtn:hover{
+    -fx-background-color: black;
+    -fx-cursor: hand;
+}
+
+#homeAnPn{
+    -fx-background-color: #155d15;
+}
+.mainBtns{
+    -fx-background-color: #6df56d;
+}
+.mainBtns:hover{
+    -fx-background-color: #4db04d;
+    -fx-effect: dropshadow( three-pass-box, rgba(0, 0, 0, 0.81), 5, 0.5, 3, 3);
+    -fx-cursor:hand;
+}
+#imagePane{
+    -fx-border-style: solid;
+    -fx-border-color: #000000;
+    -fx-border-width: 3px;
+}
+
+.panes{
+    -fx-background-color: #2ac578;
+}
+.paneInputs{
+    -fx-background-color: #101a81;
+    -fx-prompt-text-fill: aqua;
+    -fx-text-fill: white;
+}
+.paneInputs:hover{
+    -fx-scale-x:1.1;
+    -fx-scale-y:1.1 ;
+}
+.paneInputs:focused{
+    -fx-background-color: #000954;
+    -fx-scale-x:1.02;
+    -fx-scale-y:1.02;
+}
+#addedDate{
+    -fx-control-inner-background:#101a81;
+    -fx-text-fill: white;
+}
+.chooseBtn{
+    -fx-background-color: #20b66c;
+}
+.chooseBtn:hover{
+    -fx-background-color: #12673d;
+    -fx-text-fill: #ffffff;
+}
+#viewPrevBtn , #updateBtn{
+    -fx-text-fill: black;
+    -fx-background-color: #8b8be0;
+}
+
+#viewPrevBtn:hover,#updateBtn:hover{
+    -fx-text-fill: #b9b9b9;
+    -fx-background-color: #1d1dce;
+    -fx-cursor: hand;
+}
+
+#saveBtn {
+    -fx-background-color: #a4a4ff;
+}
+#getUpdDetailsBtn{
+    -fx-background-color: #00ff94;
+}
+#getUpdDetailsBtn:hover{
+    -fx-background-color: #009658;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}
+
+#saveBtn:hover{
+    -fx-text-fill: #b9b9b9;
+    -fx-background-color: #1d1dce;
+    -fx-cursor: hand;
+}
+#deleteBtn{
+    -fx-background-color: #ff9e8b;
+}
+#deleteBtn:hover{
+    -fx-background-color: #c20e0e;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}
+
+.secondaryPane{
+    -fx-background-color: #2a5942;
+}
+
+#uidFirstInput{
+    -fx-text-fill: #eedede;
+    -fx-background-color: #0b74f1;
+}
+#uidFirstInput:hover{
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+.viewTableColumns{
+    -fx-background-color: #006056;
+    -fx-text-fill: white;
+
+}
+.viewTableColumns:even{
+    -fx-background-color: #34ecc0;
+    -fx-text-fill: #00004A;
+}
+
+.table-row-cell:selected .viewTableColumns {
+    -fx-background-color: #ffe99b;
+    -fx-text-fill: black;
+}
+
+
+.tableColumn{
+    -fx-background-color: #005c7c;
+}
+
+.tableColumn:even{
+    -fx-background-color: #00a6e1;
+    -fx-text-fill: #000000;
+}
+.tableColumn:odd{
+    -fx-background-color: #86cce3;
+    -fx-text-fill: #000000;
+}
+
+.table-row-cell:selected .tableColumn{
+    -fx-background-color: #ffe99b;
+    -fx-text-fill: black;
+}
+
+#ldiPane{
+    -fx-background-color: #00a6e1;
+}
+
+#ldiButton{
+    -fx-background-color: #935bf3;
+}
+
+#ldiButton:hover{
+    -fx-background-color: #581bc0;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}
+
+.ldiTable{
+    -fx-background-color: #a8f3ea;
+}
+
+.ldiTable:even{
+    -fx-background-color: #4bdecc;
+}
+
+.table-row-cell:selected .ldiTable{
+    -fx-background-color: #ffe99b;
+    -fx-text-fill: black;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: black;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: grey;
+}
+
+

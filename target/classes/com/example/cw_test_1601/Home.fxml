@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="homeAnPn" cache="true" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="573.0" prefWidth="702.0" stylesheets="@Application.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cw_test_1601.Controller">
+   <children>
+      <Label layoutX="173.0" layoutY="34.0" text="Welcome to Café John!" textFill="WHITE">
+         <font>
+            <Font size="36.0" />
+         </font>
+      </Label>
+      <Line endX="483.5" endY="81.0" layoutX="43.0" layoutY="-6.0" startX="124.0" startY="84.0" stroke="RED" strokeWidth="5.0" />
+      <Button id="image" fx:id="aidBtn" alignment="CENTER" contentDisplay="CENTER" layoutX="33.0" layoutY="167.0" mnemonicParsing="false" onAction="#onClickAIDButton" prefHeight="126.0" prefWidth="146.0" styleClass="mainBtns" textAlignment="CENTER" textFill="#ee0808" wrapText="true">
+         
+
+         <font>
+            <Font size="30.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="100.0" fitWidth="100.0">
+               <image>
+                  <Image url="@Icons/main1.png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <Button fx:id="didBtn" alignment="BOTTOM_CENTER" layoutX="194.0" layoutY="167.0" mnemonicParsing="false" onAction="#onClickDIDButton" prefHeight="115.0" prefWidth="146.0" styleClass="mainBtns" textFill="#ee0808" wrapText="true">
+         <font>
+            <Font size="30.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="106.0" fitWidth="88.0">
+               <image>
+                  <Image url="@Icons/main2.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="uidBtn" alignment="BOTTOM_CENTER" layoutX="363.0" layoutY="167.0" mnemonicParsing="false" onAction="#onClickUIDButton" prefHeight="126.0" prefWidth="146.0" styleClass="mainBtns" textFill="#ee0808" wrapText="true">
+         <font>
+            <Font size="30.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="102.0" fitWidth="102.0">
+               <image>
+                  <Image url="@Icons/main3.png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <Button fx:id="viewBtn" alignment="BOTTOM_CENTER" layoutX="523.0" layoutY="167.0" mnemonicParsing="false" onAction="#onClickVIDButton" prefHeight="126.0" prefWidth="146.0" styleClass="mainBtns" textFill="#ee0808" wrapText="true">
+         <font>
+            <Font size="30.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="101.0" fitWidth="101.0">
+               <image>
+                  <Image url="@Icons/main4.png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <Button fx:id="sidBtn" alignment="BOTTOM_CENTER" layoutX="33.0" layoutY="353.0" mnemonicParsing="false" onAction="#onClickSIDButton" prefHeight="126.0" prefWidth="146.0" styleClass="mainBtns" textFill="#ee0808" wrapText="true">
+         <font>
+            <Font size="30.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="98.0" fitWidth="101.0">
+               <image>
+                  <Image url="@Icons/main5.png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <Button fx:id="sddBtn" alignment="BOTTOM_CENTER" layoutX="194.0" layoutY="353.0" mnemonicParsing="false" onAction="#onClickSDDButton" prefHeight="126.0" prefWidth="146.0" styleClass="mainBtns" textFill="#ee0808" wrapText="true">
+         
+
+         <font>
+            <Font size="30.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="101.0" fitWidth="100.0">
+               <image>
+                  <Image url="@Icons/main6.png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <Button fx:id="vrlBtn" alignment="BOTTOM_CENTER" layoutX="363.0" layoutY="353.0" mnemonicParsing="false" onAction="#onClickVRLButton" prefHeight="126.0" prefWidth="146.0" styleClass="mainBtns" textFill="#ee0808" wrapText="true">
+         <font>
+            <Font size="30.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="101.0" fitWidth="101.0">
+               <image>
+                  <Image url="@Icons/main7.png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <Button fx:id="ldiBtn" alignment="BOTTOM_CENTER" layoutX="524.0" layoutY="353.0" mnemonicParsing="false" onAction="#onClickLDIButton" prefHeight="126.0" prefWidth="146.0" styleClass="mainBtns" textFill="#ee0808" wrapText="true">
+         <font>
+            <Font size="30.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="101.0" fitWidth="97.0">
+               <image>
+                  <Image url="@Icons/main8.png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <Text fill="RED" layoutX="42.0" layoutY="318.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Add Items" textAlignment="CENTER" wrappingWidth="128.30712890625">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Text>
+      <Text fill="RED" layoutX="203.0" layoutY="318.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Delete Items" textAlignment="CENTER" wrappingWidth="128.30712890625">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Text>
+      <Text fill="RED" layoutX="369.0" layoutY="319.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Update Items" textAlignment="CENTER" wrappingWidth="136.30712890625">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Text>
+      <Text fill="RED" layoutX="529.0" layoutY="319.0" strokeType="OUTSIDE" strokeWidth="0.0" text="View Items" textAlignment="CENTER" wrappingWidth="136.30712890625">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Text>
+      <Text fill="RED" layoutX="46.0" layoutY="511.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Save Items" textAlignment="CENTER" wrappingWidth="128.30712890625">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Text>
+      <Text fill="RED" layoutX="208.0" layoutY="511.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Select Dealer" textAlignment="CENTER" wrappingWidth="128.30712890625">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Text>
+      <Text fill="RED" layoutX="373.0" layoutY="511.0" strokeType="OUTSIDE" strokeWidth="0.0" text="View Dealer" textAlignment="CENTER" wrappingWidth="128.30712890625">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Text>
+      <Text fill="RED" layoutX="537.0" layoutY="511.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Dealer Items" textAlignment="CENTER" wrappingWidth="128.30712890625">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Text>
+
+
+
+   </children>
+</AnchorPane>

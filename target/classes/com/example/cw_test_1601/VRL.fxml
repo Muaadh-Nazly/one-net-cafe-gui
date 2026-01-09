@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="303.0" prefWidth="299.0" stylesheets="@Application.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cw_test_1601.VRL">
+   <children>
+      <TableView fx:id="dealerTable" prefHeight="301.0" prefWidth="299.0">
+        <columns>
+          <TableColumn fx:id="name" prefWidth="94.0" sortable="false" styleClass="tableColumn">
+               <graphic>
+                  <Text fill="WHITE" smooth="false" strokeType="OUTSIDE" strokeWidth="0.0" text="Name" />
+               </graphic></TableColumn>
+          <TableColumn fx:id="teleNo" prefWidth="123.0" sortable="false" styleClass="tableColumn">
+               <graphic>
+                  <Text fill="WHITE" smooth="false" strokeType="OUTSIDE" strokeWidth="0.0" text="Telephone Number" />
+               </graphic></TableColumn>
+            <TableColumn fx:id="locations" prefWidth="81.0" sortable="false" styleClass="tableColumn">
+               <graphic>
+                  <Text fill="WHITE" smooth="false" strokeType="OUTSIDE" strokeWidth="0.0" text="Location" />
+               </graphic></TableColumn>
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

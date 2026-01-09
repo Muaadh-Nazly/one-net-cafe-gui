@@ -1,0 +1,4 @@
+Sirius,077-4598235,Kurunegala
+Speaker , Samsung , 13500.00 , 10
+Keyboard , HP , 3500.00 , 20
+Mouse , HP , 2000.00 , 18

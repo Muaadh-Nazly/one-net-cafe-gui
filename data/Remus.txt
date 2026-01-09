@@ -1,0 +1,4 @@
+Remus,075-2389876,Colombo
+Router , Dialog , 3800.00 , 11
+Monitor , Dell , 11750.00 , 10
+Mouse , Dell , 2150 , 14

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane styleClass="secondaryPane" prefHeight="496.0" prefWidth="478.0" stylesheets="@Application.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cw_test_1601.UID">
+    <Label layoutX="41.0" layoutY="59.0" prefHeight="27.0" prefWidth="394.0" text="Enter the item code that need to be updated" textFill="#a6ff00">
+        <font>
+            <Font size="21.0" />
+        </font>
+    </Label>
+    <TextField id="uidFirstInput" fx:id="updCode" layoutX="145.0" layoutY="104.0" prefHeight="26.0" prefWidth="204.0">
+      <font>
+         <Font size="20.0" />
+      </font></TextField>
+    <Button id="getUpdDetailsBtn" fx:id="updCodeBtn" layoutX="190.0" layoutY="163.0" mnemonicParsing="false" onAction="#onClickGetDts" prefWidth="95.0" text="Get Details">
+      <font>
+         <Font size="16.0" />
+      </font></Button>
+    <Label fx:id="errorNotFound" alignment="CENTER" layoutX="21.0" layoutY="222.0" prefHeight="17.0" prefWidth="436.0" textAlignment="CENTER" textFill="#ff2f2f">
+      <font>
+         <Font size="20.0" />
+      </font></Label>
+   <TableView fx:id="tableCodes" layoutY="296.0" prefHeight="200.0" prefWidth="478.0">
+     <columns>
+       <TableColumn fx:id="codes" prefWidth="239.0" styleClass="tableColumn">
+            <graphic>
+               <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Codes" />
+            </graphic></TableColumn>
+       <TableColumn fx:id="names" prefWidth="238.0" styleClass="tableColumn">
+            <graphic>
+               <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Names" />
+            </graphic></TableColumn>
+     </columns>
+   </TableView>
+</AnchorPane>

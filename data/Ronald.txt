@@ -1,0 +1,4 @@
+Ronald,074-1088401,Kandy
+Monitor , Samsung , 12000.00 , 8
+Desk , Damro , 14000.00 , 15
+Office-Chair , Damro , 6000.00 , 9

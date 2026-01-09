@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="loginPane" prefHeight="445.0" prefWidth="627.0" stylesheets="@Application.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cw_test_1601.Application">
+   <children>
+      <Text id="loginTitle" fill="#2800ff" layoutX="121.0" layoutY="68.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Login to John Net Cafe">
+         <font>
+            <Font size="40.0" />
+         </font>
+      </Text>
+      <Text layoutX="53.0" layoutY="204.0" strokeType="OUTSIDE" strokeWidth="0.0"  text="User Name">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Text>
+      <Text layoutX="53.0" layoutY="298.0" strokeType="OUTSIDE" strokeWidth="0.0"  text="Password">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Text>
+      <TextField fx:id="userName" layoutX="235.0" layoutY="167.0" styleClass="loginInputs">
+         <font>
+            <Font size="27.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="passwordVisible" layoutX="235.0" layoutY="257.0" styleClass="loginInputs">
+         <font>
+            <Font size="27.0" />
+         </font>
+      </TextField>
+      <PasswordField fx:id="passwordHidden" layoutX="235.0" layoutY="257.0" prefHeight="59.0" prefWidth="339.0" styleClass="loginInputs">
+         <font>
+            <Font size="20.0" />
+         </font></PasswordField>
+      <CheckBox fx:id="showPassword" layoutX="243.0" layoutY="330.0" mnemonicParsing="false" onMouseClicked="#onMouseClick" text="Show Password">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </CheckBox>
+      <Button id="loginBtn" layoutX="276.0" layoutY="375.0" mnemonicParsing="false" onAction="#onLoginBtn" prefHeight="47.0" prefWidth="74.0" text="Login" textFill="WHITE">
+         <font>
+            <Font size="19.0" />
+         </font>
+      </Button>
+      <Text fx:id="loginError" fill="RED" layoutX="88.0" layoutY="138.0" strokeType="OUTSIDE" strokeWidth="0.0" textAlignment="CENTER" wrappingWidth="454.21630859375">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Text>
+   </children>
+</AnchorPane>

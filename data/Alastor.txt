@@ -1,0 +1,4 @@
+Alastor, 072-5365753 , Kaluthara
+Keyboard , IBM , 3250.00 , 16
+Speaker , JBL , 13000.00 , 9
+Monitor , HP , 12500.00 , 9
